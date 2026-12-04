@@ -94,9 +94,6 @@ _It shows the students belonging to a class where in their personal information 
 | Method Name | What does it do? |
 |---|---|
 |+ display_attendance_info() | Displays the student's attendance information. |
-| | |
-| | |
-| | |
 
 ---
 
@@ -121,8 +118,6 @@ _Represents the students that is in charge of monitoring updating the attendance
 |---|---|
 |+ display_attendance_info() |Displays the student's attendance information. |
 |+ update_attendance_()|Records and updates the attendance status of the students in the attendance sheet. |
-| | |
-| | |
 
 ---
 
@@ -136,10 +131,10 @@ __________________________________________________
 #### Attributes
 
 | Attribute | Description |
-| - name| The subject teacher's full name. |
-| - teacher_id| The identification number specifically assigned to the teacher. |
-| - subject| The specific subject taught by the teacher. |
-| - department| The academic department the teacher belongs to. |
+| - name | The subject teacher's full name. |
+| - teacher_id | The identification number specifically assigned to the teacher. |
+| - subject | The specific subject taught by the teacher. |
+| - department | The academic department the teacher belongs to. |
 
 
 #### Methods
