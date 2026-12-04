@@ -128,7 +128,7 @@ _Represents the students that is in charge of monitoring updating the attendance
 
 ### Class No. 3
 
-**Class Name:** __
+**Class Name:** Subject_Teacher
 
 **Purpose:**  
 __________________________________________________
@@ -154,6 +154,28 @@ __________________________________________________
 **Reminder:** Keep your project simple. Avoid creating unnecessary classes.
 
 ---
+### Class No. 4
+
+**Class Name:** Adviser
+
+**Purpose:**  
+__________________________________________________
+
+#### Attributes
+
+| Attribute | Description |
+| - name| The adviser's full name. |
+| - teacher_id| The identification number specifically assigned to the adviser. |
+| - advisory_class| The specific class or section supervised by the adviser. |
+| - department| The academic department the adviser belongs to. |
+
+
+#### Methods
+
+| Method Name | What does it do? |
+|+ record_status()| Adds or updates a student's attendance status on the sheet.|
+|+ mark_confirmed()| Marks the attendance sheet as verified by the subject teacher. |
+| +display_sheet()| Displays all recorded attendance statuses for the class and date. |
 
 ## Part 5. Identify Class Relationships
 
