@@ -164,8 +164,8 @@ __________________________________________________
 #### Attributes
 
 | Attribute | Description |
-| - name| The adviser's full name. |
-| - teacher_id| The identification number specifically assigned to the adviser. |
+| - name | The adviser's full name. |
+| - teacher_id | The identification number specifically assigned to the adviser. |
 | - advisory_class| The specific class or section supervised by the adviser. |
 | - department| The academic department the adviser belongs to. |
 
