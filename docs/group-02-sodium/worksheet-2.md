@@ -75,10 +75,10 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** ____________Student______________________
+**Class Name:** _Student_
 
 **Purpose:**  
-_It shows the students belonging to a class where in their personal information and attendance status are recorded and monitored in the system.______________________________________________
+_It shows the students belonging to a class where in their personal information and attendance status are recorded and monitored in the system.
 
 #### Attributes
 
