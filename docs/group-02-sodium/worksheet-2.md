@@ -75,25 +75,25 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** ____________Student______________________
 
 **Purpose:**  
-__________________________________________________
+_It shows the students belonging to a class where in their personal information and attendance status are recorded and monitored in the system.______________________________________________
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|- name| The student's full name.  |
+| - age| The age of the student. |
+|- student_id| The identification number specifically assigned to the student.|
+|- status | The attendance status of the student.|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
+|+ display_attendance_info() | Displays the student's attendance information. |
 | | |
 | | |
 | | |
