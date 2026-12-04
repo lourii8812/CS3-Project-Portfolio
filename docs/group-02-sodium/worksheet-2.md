@@ -102,7 +102,33 @@ _It shows the students belonging to a class where in their personal information 
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** _Class_Monitor_
+
+**Purpose:**  
+_Represents the students that is in charge of monitoring updating the attendance records of their fellow classmates.
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| - name| The student's full name.|
+| - age| The age of the student.|
+| - student_id|The identification number specifically assigned to the student. |
+| - status|  The attendance status of the student.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|+ display_attendance_info() |Displays the student's attendance information. |
+|+ update_attendance_()|Records and updates the attendance status of the students in the attendance sheet. |
+| | |
+| | |
+
+---
+
+### Class No. 3
+
+**Class Name:** __
 
 **Purpose:**  
 __________________________________________________
@@ -114,18 +140,16 @@ __________________________________________________
 | | |
 | | |
 | | |
-| | |
+| |  |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
 | | |
+|| |
 | | |
 | | |
-| | |
-
----
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
