@@ -136,20 +136,18 @@ __________________________________________________
 #### Attributes
 
 | Attribute | Description |
-|---|---|
-| | |
-| | |
-| | |
-| |  |
+| - name| The subject teacher's full name. |
+| - teacher_id| The identification number specifically assigned to the teacher. |
+| - subject| The specific subject taught by the teacher. |
+| - department| The academic department the teacher belongs to. |
+
 
 #### Methods
 
 | Method Name | What does it do? |
-|---|---|
-| | |
-|| |
-| | |
-| | |
+|+ confirm_attendance()| Verifies and confirms the attendance status recorded by the class monitor in the attendance sheet.|
+| +view_attendance_sheet()| Displays the current attendance record for their assigned class and subject. |
+| +display_teacher_info()| Displays the teacher's name, ID, and assigned subject. |
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
