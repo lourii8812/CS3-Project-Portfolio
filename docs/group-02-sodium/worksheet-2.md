@@ -125,7 +125,7 @@ _Represents the students that is in charge of monitoring updating the attendance
 
 **Class Name:** Subject_Teacher
 
-**Purpose:**  
+**Purpose:**  Represents the teacher assigned to a specific subject and class who verifies and confirms attendance records.
 __________________________________________________
 
 #### Attributes
@@ -153,7 +153,7 @@ __________________________________________________
 
 **Class Name:** Adviser
 
-**Purpose:**  
+**Purpose:**  Represents the homeroom adviser who oversees a specific section and reviews or monitors overall attendance records.
 __________________________________________________
 
 #### Attributes
@@ -178,9 +178,9 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | Teacher | Association | Student | The teacher has many relationships with many students  in their class by checking and confirming their attendance |
+| 1 | Subject_Teacher | Association | Student | The teacher has many relationships with many students  in their class by checking and confirming their attendance |
 | 2 | Class_Monitor | Inheritance | Student | The class monitor is a specialized version of a student, but with specific duties |
-| 3 | Teacher | Inheritance | Subject_Teacher | The subject teacher is a specialized version of a teacher, but the teacher is assigned to a specific subject. |
+| 3 | Subject_Teacher | Inheritance | Subject_Teacher | The subject teacher is a specialized version of a teacher, but the teacher is assigned to a specific subject. |
 | 4 | Class_Monitor | Association | Attendance_Sheet | The class monitor interacts with the attendance sheet by monitoring and updating the attendance of students using the attendance sheet. |
 
 ### Relationship Types
