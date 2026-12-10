@@ -131,6 +131,7 @@ __________________________________________________
 #### Attributes
 
 | Attribute | Description |
+|---|---|
 | - name | The subject teacher's full name. |
 | - teacher_id | The identification number specifically assigned to the teacher. |
 | - subject | The specific subject taught by the teacher. |
@@ -140,6 +141,7 @@ __________________________________________________
 #### Methods
 
 | Method Name | What does it do? |
+|---|---|
 |+ confirm_attendance()| Verifies and confirms the attendance status recorded by the class monitor in the attendance sheet.|
 | +view_attendance_sheet()| Displays the current attendance record for their assigned class and subject. |
 | +display_teacher_info()| Displays the teacher's name, ID, and assigned subject. |
@@ -159,6 +161,7 @@ __________________________________________________
 #### Attributes
 
 | Attribute | Description |
+|---|---|
 | - name | The adviser's full name. |
 | - teacher_id | The identification number specifically assigned to the adviser. |
 | - advisory_class| The specific class or section supervised by the adviser. |
@@ -168,6 +171,7 @@ __________________________________________________
 #### Methods
 
 | Method Name | What does it do? |
+|---|---|
 |+ record_status()| Adds or updates a student's attendance status on the sheet.|
 |+ mark_confirmed()| Marks the attendance sheet as verified by the subject teacher. |
 | +display_sheet()| Displays all recorded attendance statuses for the class and date. |
