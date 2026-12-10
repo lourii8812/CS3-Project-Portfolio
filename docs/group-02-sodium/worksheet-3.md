@@ -43,3 +43,7 @@ Your diagram should include:
 #### C. Overall Design Explanation
 
 Explain briefly how your classes work together in your proposed system.
+In our proposed system, the classes work together to track daily attendance and manage student absences or tardiness. 
+During each class, the Class_Monitor logs student statuses on the Attendance_Sheet, and the Subject_Teacher checks and confirms it for their subject period.
+The Adviser reviews all Attendance_Sheet records across different subjects to monitor the whole class and spot absences or late arrivals.
+Tardy or absent Students are linked to an Admission_Slip, which the Adviser checks, validates, or issues when they return to class. 
