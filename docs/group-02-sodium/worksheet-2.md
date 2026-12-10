@@ -170,6 +170,8 @@ _Represents the teacher assigned to a specific subject and class who verifies an
 |+ mark_confirmed()| Marks the attendance sheet as verified by the subject teacher. |
 | +display_sheet()| Displays all recorded attendance statuses for the class and date. |
 
+---
+
 ### Class No. 5
 
 **Class Name:** Attendance_sheet
