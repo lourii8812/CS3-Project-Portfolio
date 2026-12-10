@@ -78,7 +78,7 @@ Analyze the attributes and methods of each identified class.
 **Class Name:** _Student_
 
 **Purpose:**  
-_It shows the students belonging to a class where in their personal information and attendance status are recorded and monitored in the system.
+_It shows the students belonging to a class where in their personal information and attendance status are recorded and monitored in the system._
 
 #### Attributes
 
@@ -102,7 +102,7 @@ _It shows the students belonging to a class where in their personal information 
 **Class Name:** _Class_Monitor_
 
 **Purpose:**  
-_Represents the students that is in charge of monitoring updating the attendance records of their fellow classmates.
+_Represents the students that is in charge of monitoring updating the attendance records of their fellow classmates._
 #### Attributes
 
 | Attribute | Description |
@@ -125,9 +125,8 @@ _Represents the students that is in charge of monitoring updating the attendance
 
 **Class Name:** Subject_Teacher
 
-**Purpose:**  Represents the teacher assigned to a specific subject and class who verifies and confirms attendance records.
-__________________________________________________
-
+**Purpose:**  
+_Represents the teacher assigned to a specific subject and class who verifies and confirms attendance records._
 #### Attributes
 
 | Attribute | Description |
@@ -146,17 +145,12 @@ __________________________________________________
 | +view_attendance_sheet()| Displays the current attendance record for their assigned class and subject. |
 | +display_teacher_info()| Displays the teacher's name, ID, and assigned subject. |
 
-**Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
-
-**Reminder:** Keep your project simple. Avoid creating unnecessary classes.
-
 ---
 ### Class No. 4
 
 **Class Name:** Adviser
 
-**Purpose:**  Represents the homeroom adviser who oversees a specific section and reviews or monitors overall attendance records.
-__________________________________________________
+**Purpose:**  _Represents the homeroom adviser who oversees a specific section and reviews or monitors overall attendance records._
 
 #### Attributes
 
@@ -175,6 +169,56 @@ __________________________________________________
 |+ record_status()| Adds or updates a student's attendance status on the sheet.|
 |+ mark_confirmed()| Marks the attendance sheet as verified by the subject teacher. |
 | +display_sheet()| Displays all recorded attendance statuses for the class and date. |
+
+### Class No. 5
+
+**Class Name:** Attendance_sheet
+
+**Purpose:** _Displays class attendance._
+
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| - date: Str | Attributes include the date, subject period, and a student’s status (absent, tardy, cut class, present). |
+| - subj_period: Str | Attributes include the date, subject period, and a student’s status (absent, tardy, cut class, present). |
+| - status: Str | Attributes include the date, subject period, and a student’s status (absent, tardy, cut class, present). |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| - display_student_info() | Displays the information of the student (their attributes) and checks the attendance status of their classmates. |
+| - attendance_checker() | Checks the attendance status of students. |
+
+---
+
+### Class No. 6
+
+**Class Name:** Class
+
+**Purpose:** _Holds everyone together, separating groups of students from everyone else._
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| - name: Str | These attributes are a requirement for each class. |
+| - Students: list<Students> | These attributes are a requirement for each class. |
+| - Adviser: list<Adviser> | These attributes are a requirement for each class. |
+| - Subjects: list<Teacher> | These attributes are a requirement for each class. |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| - display_teacher_info() | Displays their information and confirms the attendance for a specific subject. |
+| - confirm_attendance() | Displays their information and confirms the attendance for a specific subject. |
+
+**Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
+
+**Reminder:** Keep your project simple. Avoid creating unnecessary classes.
 
 ## Part 5. Identify Class Relationships
 
