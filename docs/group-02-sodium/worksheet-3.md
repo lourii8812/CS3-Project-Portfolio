@@ -24,9 +24,9 @@ Your diagram should include:
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
 | Students | Represents the students whose attendance is being monitored.  | To store student information and record their attendance status. |
-| Adviser| Represents the teacher in charge of the entire class.| To supervise and confirm the attendance records.  |
+| Adviser | Represents the teacher in charge of the entire class.| To supervise and confirm the attendance records.  |
 | Class_Monitor | Represents the student in charge of monitoring attendance. | To update and monitor attendance status of fellow classmates. |
-|Attendance_Sheet| Represents the attendance record of the students for a specific time and subject period. | Keeps track of students who are present, tardy, or absent.  |
+| Attendance_Sheet | Represents the attendance record of the students for a specific time and subject period. | Keeps track of students who are present, tardy, or absent.  |
 | Subject_Teacher  | Represents the teachers who handle other subjects.| They can monitor and and record the student's attendance status during their respective classes.|
 | Admission_Slip  | Reperesents the slip issued by the students who are tardy of absent.|It is the document that accounts for the students who are late or absent.|
 #### B. Explain Your Relationships
