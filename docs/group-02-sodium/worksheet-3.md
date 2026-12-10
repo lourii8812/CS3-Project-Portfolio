@@ -32,12 +32,12 @@ Your diagram should include:
 #### B. Explain Your Relationships
 
 | Relationship | Explanation |
-| Inheritance (Class_Monitor —▷ Students) | Class_Monitor is a specialized type of Students that inherits basic student attributes and behaviors while adding duties for monitoring and updating class attendance.|
-| Association (Class_Monitor 1 ─── 0.. Attendance_Sheet) | A Class_Monitor interacts with Attendance_Sheet records to log and update students' attendance statuses during class periods. |
-| Association (Subject_Teacher 1 ─── 0.. Attendance_Sheet) | A Subject_Teacher reviews, records, or confirms the Attendance_Sheet for the specific subject and time period they teach. |
-| Association (Adviser 1 ─── 0.. Attendance_Sheet) | The Adviser oversees and checks Attendance_Sheet records to monitor overall class attendance and follow up on absences or tardiness. |
-| Association (Students 0.. ─── 0.. Admission_Slip) | Students who are tardy or absent are linked to an Admission_Slip that accounts for their late arrival or absence. |
-| Association (Adviser 1 ─── 0.. Admission_Slip) | The Adviser reviews, validates, or issues Admission_Slip records for students returning after an absence or tardiness.
+| Inheritance Class_Monitor —▷ Students | Class_Monitor is a specialized type of Students that inherits basic student attributes and behaviors while adding duties for monitoring and updating class attendance. |
+| Association Class_Monitor 1 ─── * Attendance_Sheet | A Class_Monitor interacts with Attendance_Sheet records to log and update students' attendance statuses during class periods. |
+| Association Subject_Teacher 1 ─── * Attendance_Sheet | A Subject_Teacher reviews, records, or confirms the Attendance_Sheet for the specific subject and time period they teach. |
+| Association Adviser 1 ─── * Attendance_Sheet | The Adviser oversees and checks Attendance_Sheet records to monitor overall class attendance and follow up on absences or tardiness. |
+| Association Students * ─── * Admission_Slip | Students who are tardy or absent are linked to an Admission_Slip that accounts for their late arrival or absence. |
+| Association Adviser 1 ─── * Admission_Slip | The Adviser reviews, validates, or issues Admission_Slip records for students returning after an absence or tardiness. |
 
 #### C. Overall Design Explanation
 
